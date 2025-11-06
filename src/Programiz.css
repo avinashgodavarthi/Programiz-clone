@@ -1,0 +1,95 @@
+
+#div2{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 100px;
+    margin-top: 50px;
+}
+
+.btn1{
+    height: 40px;
+    width: 100px;
+    background-color: white;
+    border: 1px solid black;
+    box-shadow: 0px 10px 10px 0px grey;
+    color: black;
+    font-family:  'Arial Narrow Bold';
+    font-size: large;
+
+}
+.btn1:hover{
+    color: white;
+    background-color: black;
+}
+
+
+
+#div3{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 100px;
+}
+
+.btn2{
+    height: 40px;
+    width: 100px;
+    margin-top: 30px;
+    background-color: white;
+    border: 1px solid black;
+    box-shadow: 0px 10px 10px 0px grey;
+    font-family:  'Arial Narrow Bold';
+    font-size: large;
+}
+
+.btn2:hover{
+    color: white;
+    background-color: black;
+}
+
+#div4{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 100px;
+}
+
+.btn3{
+    height: 40px;
+    width: 100px;
+    margin-top: 30px;
+    background-color: white;
+     border: 1px solid black;
+    box-shadow: 0px 10px 10px 0px grey;
+    font-family:  'Arial Narrow Bold';
+    font-size: large;
+}
+
+.btn3:hover{
+    color: white;
+    background-color: black;
+}
+
+#div5{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 100px;
+}
+
+.btn4{
+    height: 40px;
+    width: 100px;
+    margin-top: 30px;
+    background-color: white;
+    border: 1px solid black;
+    box-shadow: 0px 10px 10px 0px grey;
+    font-family:  'Arial Narrow Bold';
+    font-size: large;
+}
+
+.btn4:hover{
+    color: white;
+    background-color: black;
+}
